@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A55E2B4-65C1-4D39-852D-407FF0852F18}|ZastitaInformacija\\ZastitaInformacija.csproj|c:\\users\\jana\\source\\repos\\zi_jana_dilberovic_18619\\zastitainformacija\\kriptoalgoritmi\\simplesubstitution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A55E2B4-65C1-4D39-852D-407FF0852F18}|ZastitaInformacija\\ZastitaInformacija.csproj|solutionrelative:zastitainformacija\\kriptoalgoritmi\\simplesubstitution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A55E2B4-65C1-4D39-852D-407FF0852F18}|ZastitaInformacija\\ZastitaInformacija.csproj|C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\zastitainformacija\\kriptoalgoritmi\\a52.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A55E2B4-65C1-4D39-852D-407FF0852F18}|ZastitaInformacija\\ZastitaInformacija.csproj|solutionrelative:zastitainformacija\\kriptoalgoritmi\\a52.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8851A9DF-6326-4252-BB4E-7A9BDCFDEC24}|ZastitaInformacijaWin\\ZastitaInformacijaWin.csproj|c:\\users\\jana\\source\\repos\\zi_jana_dilberovic_18619\\zastitainformacijawin\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8851A9DF-6326-4252-BB4E-7A9BDCFDEC24}|ZastitaInformacijaWin\\ZastitaInformacijaWin.csproj|solutionrelative:zastitainformacijawin\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A55E2B4-65C1-4D39-852D-407FF0852F18}|ZastitaInformacija\\ZastitaInformacija.csproj|C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\zastitainformacija\\hesalgoritmi\\md5hash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A55E2B4-65C1-4D39-852D-407FF0852F18}|ZastitaInformacija\\ZastitaInformacija.csproj|solutionrelative:zastitainformacija\\hesalgoritmi\\md5hash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A55E2B4-65C1-4D39-852D-407FF0852F18}|ZastitaInformacija\\ZastitaInformacija.csproj|C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\zastitainformacija\\service1.svc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A55E2B4-65C1-4D39-852D-407FF0852F18}|ZastitaInformacija\\ZastitaInformacija.csproj|solutionrelative:zastitainformacija\\service1.svc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8851A9DF-6326-4252-BB4E-7A9BDCFDEC24}|ZastitaInformacijaWin\\ZastitaInformacijaWin.csproj|c:\\users\\jana\\source\\repos\\zi_jana_dilberovic_18619\\zastitainformacijawin\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8851A9DF-6326-4252-BB4E-7A9BDCFDEC24}|ZastitaInformacijaWin\\ZastitaInformacijaWin.csproj|solutionrelative:zastitainformacijawin\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacijaWin\\Form1.cs",
+              "RelativeDocumentMoniker": "ZastitaInformacijaWin\\Form1.cs",
+              "ToolTip": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacijaWin\\Form1.cs",
+              "RelativeToolTip": "ZastitaInformacijaWin\\Form1.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAADwv/sCAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T15:45:59.413Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SimpleSubstitution.cs",
+              "DocumentMoniker": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacija\\KriptoAlgoritmi\\SimpleSubstitution.cs",
+              "RelativeDocumentMoniker": "ZastitaInformacija\\KriptoAlgoritmi\\SimpleSubstitution.cs",
+              "ToolTip": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacija\\KriptoAlgoritmi\\SimpleSubstitution.cs",
+              "RelativeToolTip": "ZastitaInformacija\\KriptoAlgoritmi\\SimpleSubstitution.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T09:26:52.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Service1.svc.cs",
+              "DocumentMoniker": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacija\\Service1.svc.cs",
+              "RelativeDocumentMoniker": "ZastitaInformacija\\Service1.svc.cs",
+              "ToolTip": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacija\\Service1.svc.cs",
+              "RelativeToolTip": "ZastitaInformacija\\Service1.svc.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA1wGkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T11:35:46.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MD5Hash.cs",
+              "DocumentMoniker": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacija\\HesAlgoritmi\\MD5Hash.cs",
+              "RelativeDocumentMoniker": "ZastitaInformacija\\HesAlgoritmi\\MD5Hash.cs",
+              "ToolTip": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacija\\HesAlgoritmi\\MD5Hash.cs",
+              "RelativeToolTip": "ZastitaInformacija\\HesAlgoritmi\\MD5Hash.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T11:31:53.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacijaWin\\Form1.cs",
+              "RelativeDocumentMoniker": "ZastitaInformacijaWin\\Form1.cs",
+              "ToolTip": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacijaWin\\Form1.cs [Design]",
+              "RelativeToolTip": "ZastitaInformacijaWin\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:56:34.706Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "A52.cs",
+              "DocumentMoniker": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacija\\KriptoAlgoritmi\\A52.cs",
+              "RelativeDocumentMoniker": "ZastitaInformacija\\KriptoAlgoritmi\\A52.cs",
+              "ToolTip": "C:\\Users\\Jana\\source\\repos\\ZI_Jana_Dilberovic_18619\\ZastitaInformacija\\KriptoAlgoritmi\\A52.cs",
+              "RelativeToolTip": "ZastitaInformacija\\KriptoAlgoritmi\\A52.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAADwv48AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T11:32:03.39Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

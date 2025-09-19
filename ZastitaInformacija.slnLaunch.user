@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ZastitaInformacija\\ZastitaInformacija.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ZastitaInformacijaWin\\ZastitaInformacijaWin.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

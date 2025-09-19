@@ -1,0 +1,14 @@
+C:\Users\Jana\source\repos\ZastitaInformacija\ZastitaInformacija\bin\ZastitaInformacija.dll.config
+C:\Users\Jana\source\repos\ZastitaInformacija\ZastitaInformacija\bin\ZastitaInformacija.dll
+C:\Users\Jana\source\repos\ZastitaInformacija\ZastitaInformacija\bin\ZastitaInformacija.pdb
+C:\Users\Jana\source\repos\ZastitaInformacija\ZastitaInformacija\obj\Debug\ZastitaInformacija.csproj.AssemblyReference.cache
+C:\Users\Jana\source\repos\ZastitaInformacija\ZastitaInformacija\obj\Debug\ZastitaInformacija.csproj.CoreCompileInputs.cache
+C:\Users\Jana\source\repos\ZastitaInformacija\ZastitaInformacija\obj\Debug\ZastitaInformacija.dll
+C:\Users\Jana\source\repos\ZastitaInformacija\ZastitaInformacija\obj\Debug\ZastitaInformacija.pdb
+C:\Users\Jana\source\repos\ZI_Jana_Dilberovic_18619\ZastitaInformacija\bin\ZastitaInformacija.dll.config
+C:\Users\Jana\source\repos\ZI_Jana_Dilberovic_18619\ZastitaInformacija\bin\ZastitaInformacija.dll
+C:\Users\Jana\source\repos\ZI_Jana_Dilberovic_18619\ZastitaInformacija\bin\ZastitaInformacija.pdb
+C:\Users\Jana\source\repos\ZI_Jana_Dilberovic_18619\ZastitaInformacija\obj\Debug\ZastitaInformacija.csproj.AssemblyReference.cache
+C:\Users\Jana\source\repos\ZI_Jana_Dilberovic_18619\ZastitaInformacija\obj\Debug\ZastitaInformacija.csproj.CoreCompileInputs.cache
+C:\Users\Jana\source\repos\ZI_Jana_Dilberovic_18619\ZastitaInformacija\obj\Debug\ZastitaInformacija.dll
+C:\Users\Jana\source\repos\ZI_Jana_Dilberovic_18619\ZastitaInformacija\obj\Debug\ZastitaInformacija.pdb
